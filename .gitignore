@@ -1,0 +1,45 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Config Cahe
+configs/__pycache__/
+
+# DATASETS
+
+# Raw datasets
+Datasets/*
+!Datasets/.gitkeep
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+
+# Numpy files
+*.npy
+
+# Zipped datasets
+*.zip
+
+# Metadata
+*.csv
+
+# Plots (This folder and it's subfolders are created during runtime)
+Plots/
+images/*.png
+!images/t-SNE_epoch_120.png
+!images/t-SNE_epoch_150.png
+!images/t-SNE_epoch_190.png
+
+# System files
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Checkpoints
+saved_checkpoints/*
+!saved_checkpoints/.gitkeep
+!saved_checkpoints/encoder_checkpoint_latest.pt

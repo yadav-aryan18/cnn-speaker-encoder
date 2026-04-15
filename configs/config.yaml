@@ -1,0 +1,61 @@
+
+
+
+
+# Training Hyperparameters
+
+train_hyperparams:
+  num_epochs: 300
+  learning_rate: 1e-4
+  clipping_value: 3.0
+  num_spks: 32                   # Number of speakers per batch (N)
+  num_utts: 8                    # Number of utterances per speaker in a batch (M)
+  batch_size: 256
+
+
+
+
+
+# Model Hyperparameters
+
+model_hyperparams:
+  embedding_size: 256
+
+
+
+
+# Custom Dataset HyperParameters
+
+dataset:
+  raw_path: "./Datasets/LibriTTS/train-clean-100"     # Trainind dataset path
+  out_path: "./Datasets/Pre_Processed_NPZ_Chunks"     # Output path for the processed chunks
+  frame_length: 1024                                  # Length of each frame
+  n_mels: 80                                          # Number of Mel filterbanks
+  frames_per_chunk: 150                               # Number of frames per chunk
+
+
+
+
+
+
+
+
+
+# Training Load and Save Paths
+
+paths:
+  train_path: "./Datasets/Pre_Processed_NPZ_Chunks"
+  test_path: "./Datasets/test_dataset"
+  val_path: "./Datasets/validation_set"
+  infer_in_path: "./Datasets/inference_set/input"
+  infer_out_path: "./Datasets/inference_set/output/speaker_embeddings.txt"
+
+  saved_checkpoint_path: "./saved_checkpoints/encoder_checkpoint_latest.pt"
+
+  loss_history_path: "./saved_checkpoints/loss_history.npy"
+
+  lr_history_path: "./saved_checkpoints/lr_history.npy"
+
+  same_spk_eval_hist_path: "./saved_checkpoints/same_spk_eval_history.npy"
+
+  diff_spk_eval_hist_path: "./saved_checkpoints/diff_spk_eval_history.npy"
